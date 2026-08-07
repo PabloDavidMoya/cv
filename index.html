@@ -160,35 +160,21 @@
 
     .lang-switch{
       display:flex;
-      gap:6px;
       align-items:center;
-      padding:4px 6px;
-      border-radius:14px;
+      gap:7px;
+      padding:6px 12px 6px 8px;
+      border-radius:999px;
       border:1px solid rgba(255,255,255,.14);
-      background: rgba(255,255,255,.03);
-    }
-    .lang-flag{
-      display:flex;
-      align-items:center;
-      justify-content:center;
-      width:30px;
-      height:30px;
-      border-radius:50%;
-      font-size:17px;
-      line-height:1;
-      border:none;
-      background:transparent;
+      background: rgba(255,255,255,.04);
       cursor:pointer;
-      opacity:.45;
-      filter:grayscale(60%);
-      transition: opacity .2s ease, filter .2s ease, background .2s ease;
+      font-size:13px;
+      font-weight:700;
+      color:#fff;
+      transition: background .2s ease;
     }
-    .lang-flag:hover{ opacity:.8; }
-    .lang-flag.active{
-      opacity:1;
-      filter:none;
-      background: rgba(168,85,247,.18);
-    }
+    .lang-switch:hover{ background: rgba(255,255,255,.09); }
+    .lang-switch .flag-emoji{ font-size:16px; line-height:1; }
+    .lang-switch .chevron{ color: rgba(233,232,255,.5); font-size:11px; }
 
     @media (max-width:700px){
       .nav-inner{ flex-wrap:wrap; justify-content:center; row-gap:10px; }
@@ -237,10 +223,11 @@
           <a class="btn btn-ghost" href="https://www.linkedin.com/in/pablo-david-moya-74b83027/" target="_blank" rel="noopener">LinkedIn</a>
           <a class="btn btn-ghost" href="https://desaf-ia.com/about.php" target="_blank" rel="noopener">DESAF-IA</a>
           <a class="btn btn-ghost" href="https://pablodavidmoya.github.io/key-vox/" target="_blank" rel="noopener">KeyVox</a>
-          <div class="lang-switch">
-            <button type="button" class="lang-flag active" id="flagEs" onclick="setLang('es')" aria-label="Español" title="Español">🇪🇸</button>
-            <button type="button" class="lang-flag" id="flagEn" onclick="setLang('en')" aria-label="English" title="English">🇺🇸</button>
-          </div>
+          <button type="button" class="lang-switch" id="langSwitch" onclick="toggleLang()" aria-label="Cambiar idioma / Switch language">
+            <span class="flag-emoji" id="langFlag">🇪🇸</span>
+            <span id="langCode">ES</span>
+            <span class="chevron">⌄</span>
+          </button>
           <button class="btn btn-primary" onclick="window.print()"><span class="i18n-es">Descargar PDF</span><span class="i18n-en">Download PDF</span></button>
         </div>
       </div>
@@ -469,15 +456,20 @@
         if (img) img.alt = lang === 'en' ? 'Photo of Pablo Moya' : 'Foto de Pablo Moya';
       }
 
-      var flagEs = document.getElementById('flagEs');
-      var flagEn = document.getElementById('flagEn');
-      if (flagEs) flagEs.classList.toggle('active', lang === 'es');
-      if (flagEn) flagEn.classList.toggle('active', lang === 'en');
+      var flag = document.getElementById('langFlag');
+      var code = document.getElementById('langCode');
+      if (flag) flag.textContent = lang === 'en' ? '🇺🇸' : '🇪🇸';
+      if (code) code.textContent = lang === 'en' ? 'EN' : 'ES';
     }
 
     function setLang(lang){
       applyLang(lang);
       localStorage.setItem('cvLang', lang);
+    }
+
+    function toggleLang(){
+      var cur = document.documentElement.getAttribute('data-lang') || 'es';
+      setLang(cur === 'es' ? 'en' : 'es');
     }
 
     (function(){
