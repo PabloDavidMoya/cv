@@ -204,7 +204,7 @@
           <a class="btn btn-ghost" href="https://www.linkedin.com/in/pablo-david-moya-74b83027/" target="_blank" rel="noopener">LinkedIn</a>
           <a class="btn btn-ghost" href="https://desaf-ia.com/about.php" target="_blank" rel="noopener">DESAF-IA</a>
           <a class="btn btn-ghost" href="https://pablodavidmoya.github.io/key-vox/" target="_blank" rel="noopener">KeyVox</a>
-          <button class="btn btn-ghost" id="langToggle" type="button" onclick="toggleLang()">EN</button>
+          <button class="btn btn-ghost" id="langToggle" type="button" onclick="toggleLang()" aria-label="English">🇺🇸</button>
           <button class="btn btn-primary" onclick="window.print()"><span class="i18n-es">Descargar PDF</span><span class="i18n-en">Download PDF</span></button>
         </div>
       </div>
@@ -434,7 +434,10 @@
       }
 
       var btn = document.getElementById('langToggle');
-      if (btn) btn.textContent = lang === 'en' ? 'ES' : 'EN';
+      if (btn){
+        btn.textContent = lang === 'en' ? '🇪🇸' : '🇺🇸';
+        btn.setAttribute('aria-label', lang === 'en' ? 'Español' : 'English');
+      }
     }
 
     function toggleLang(){
