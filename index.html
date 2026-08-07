@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Pablo Moya — Programador, desarrollo asistido por IA, automatización y sistemas.">
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+  <meta name="googlebot" content="noindex, nofollow">
+
+  <link rel="icon" type="image/png" href="keyvoxlogo.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="keyvoxlogo.png">
+
+  <title>Pablo Moya — CV</title>
+  <link rel="stylesheet" href="styles.css">
+
+  <style>
+    /* Ajustes propios de la página CV, no tocan styles.css compartido */
+    .cv-contact{
+      display:flex;
+      flex-wrap:wrap;
+      gap:8px 14px;
+      margin-top:16px;
+      font-size:13.5px;
+      color: rgba(233,232,255,.78);
+    }
+    .cv-contact a{ color: rgba(233,232,255,.78); border-bottom:1px dotted rgba(233,232,255,.35); }
+    .cv-contact a:hover{ color:#fff; border-color:#fff; }
+
+    .entry{
+      padding:16px 0;
+      border-bottom:1px solid rgba(255,255,255,.08);
+    }
+    .entry:last-child{ border-bottom:none; padding-bottom:0; }
+    .entry-head{
+      display:flex;
+      justify-content:space-between;
+      align-items:baseline;
+      flex-wrap:wrap;
+      gap:6px 14px;
+    }
+    .entry-title{ font-weight:800; font-size:15.5px; color:#fff; }
+    .entry-org{ font-size:13.5px; color: rgba(168,85,247,.95); font-weight:700; }
+    .entry-date{
+      font-size:12px;
+      color: rgba(233,232,255,.55);
+      white-space:nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+    .entry ul{
+      margin:10px 0 0;
+      padding-left:18px;
+      display:flex;
+      flex-direction:column;
+      gap:6px;
+    }
+    .entry li{
+      font-size:13.6px;
+      color: rgba(233,232,255,.72);
+      line-height:1.55;
+    }
+    .entry li::marker{ color: var(--lila); }
+
+    .skills-grid{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:14px 24px;
+    }
+    .skill-row{ font-size:13.5px; display:flex; gap:8px; }
+    .skill-row b{
+      font-size:11px;
+      letter-spacing:.04em;
+      text-transform:uppercase;
+      color: rgba(233,232,255,.5);
+      min-width:92px;
+      font-weight:700;
+    }
+    .skill-row span{ color: rgba(233,232,255,.82); }
+
+    @media (max-width:700px){
+      .skills-grid{ grid-template-columns:1fr; }
+    }
+
+    .hero-photo{
+      width:132px;
+      height:132px;
+      border-radius:50%;
+      object-fit:cover;
+      border:3px solid rgba(168,85,247,.55);
+      box-shadow:0 8px 30px rgba(0,0,0,.35);
+      flex-shrink:0;
+    }
+    .hero-top{
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:24px;
+      flex-wrap:wrap;
+    }
+
+    /* hero centrado en la página de CV */
+    .hero-copy{ text-align:center; display:flex; flex-direction:column; align-items:center; }
+    .hero-copy .cv-contact,
+    .hero-copy .hero-meta{ justify-content:center; }
+    .hero-copy .lead{ max-width:760px; }
+
+    @media print{
+      .nav, .no-print{ display:none !important; }
+      body{ background:#fff !important; color:#14171b !important; }
+      body::before{ display:none !important; }
+      .wrap{ position:static; }
+      .card{ background:#fff !important; border-color:#ddd !important; box-shadow:none !important; break-inside:avoid; }
+      section{ padding:14px 0 !important; max-width:100% !important; }
+      h1, h2, h3, .entry-title{ color:#14171b !important; }
+      .lead, .cv-contact, .entry li, .entry-date, .skill-row span{ color:#333 !important; }
+      .entry-org{ color:#7c3aed !important; }
+      .grad{ -webkit-text-fill-color:#7c3aed; color:#7c3aed; background:none; }
+      a{ color:#333 !important; }
+      header.hero{ padding-top:0 !important; }
+      .hero-photo{ border-color:#7c3aed !important; box-shadow:none !important; }
+      @page{ size:A4; margin:14mm 12mm; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="wrap">
+
+    <nav class="nav" aria-label="Navegación">
+      <div class="nav-inner">
+        <div class="brand">
+          <a href="https://pablodavidmoya.github.io/key-vox/" style="display:flex;align-items:center;gap:10px;">
+            <img src="keyvoxlogo.png" alt="KeyVox logo" class="logo-anim" style="height:40px;width:auto;">
+          </a>
+        </div>
+        <div style="display:flex; gap:10px;">
+          <a class="btn btn-ghost" href="https://github.com/PabloDavidMoya" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/pablo-david-moya-74b83027/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn btn-ghost" href="https://desaf-ia.com/about.php" target="_blank" rel="noopener">DESAF-IA</a>
+          <a class="btn btn-ghost" href="https://pablodavidmoya.github.io/key-vox/" target="_blank" rel="noopener">KeyVox</a>
+          <button class="btn btn-primary" onclick="window.print()">Descargar PDF</button>
+        </div>
+      </div>
+    </nav>
+
+    <header class="hero" id="top" style="grid-template-columns:1fr; padding-bottom:10px;">
+      <div class="hero-copy">
+        <div class="hero-top">
+          <img class="hero-photo" src="foto.png" alt="Foto de Pablo Moya">
+          <div>
+            <div class="badge">
+              <span class="dot"></span>
+              Programador · AI-Assisted Development
+            </div>
+
+            <h1 style="font-size:clamp(34px,5vw,52px); margin:0;">Pablo <span class="grad">Moya</span></h1>
+          </div>
+        </div>
+
+        <p class="lead hero-lead-strong">
+          Programador con base en C y formación en Análisis/Desarrollo de Software (UAI), con más de una década
+          diseñando procesos y sistemas de información en entornos operativos exigentes. Especializado en
+          <strong>automatización de procesos agénticos omnicanal para marketing inteligente orientado a resultados</strong>
+          —prompting técnico, generación y revisión de código, automatización con Python— aplicados a proyectos
+          propios de marketing digital. Diplomado en Delitos Informáticos y Ciberseguridad (UAI) y administración
+          de sistemas Linux.
+        </p>
+
+        <div class="cv-contact">
+          <span>Puerto Deseado, Santa Cruz, Argentina</span>
+          <span>+595 971 853 291</span>
+          <a href="mailto:pablodavid2007@gmail.com">pablodavid2007@gmail.com</a>
+          <a href="https://github.com/PabloDavidMoya" target="_blank" rel="noopener">github.com/PabloDavidMoya</a>
+        </div>
+
+        <div class="hero-meta">
+          <span class="pill">System Architecture</span>
+          <span class="pill">AI-Assisted Development</span>
+          <span class="pill">Estructuras de Datos</span>
+          <span class="pill">Automatización con Python</span>
+          <span class="pill">Seguridad &amp; Ciberdelitos</span>
+        </div>
+      </div>
+    </header>
+
+    <section id="proyectos">
+      <div class="section-title">
+        <div>
+          <h2>Proyectos Técnicos</h2>
+          <p>Evidencia real de sistemas diseñados y mantenidos, más allá del trabajo formal en campo.</p>
+        </div>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M12 20V4M20 20v-7"/><path d="M2 20h20"/></svg></div>
+          <h3>Sistema de Auditoría y Control de Reintegros</h3>
+          <p style="color:rgba(168,85,247,.95); font-weight:700; font-size:13px; margin-bottom:8px;">Mutual "12 de Septiembre" — Sindicato Petrolero · Dic 2024 — actualidad</p>
+          <ul class="list">
+            <li><span class="check">✓</span> Soporte técnico y administración del registro para +5.000 afiliados en múltiples localidades (Pico Truncado, Las Heras).</li>
+            <li><span class="check">✓</span> Automaticé la generación de informes periódicos de auditoría —KPIs, variación entre períodos, alertas por inconsistencias— a partir de más de diez planillas de origen.</li>
+            <li><span class="check">✓</span> Presenté una propuesta para incorporar IA al sistema de control, orientada a reducir el margen de error en la carga y validación de datos.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 11-11a2 2 0 0 0-3-3L5 17z"/><path d="M13 6l3 3"/></svg></div>
+          <h3>Automatización de producción de contenido con IA</h3>
+          <p style="color:rgba(168,85,247,.95); font-weight:700; font-size:13px; margin-bottom:8px;">DESAF-IA — proyecto propio · 2025 — actualidad</p>
+          <ul class="list">
+            <li><span class="check">✓</span> Scripts en Python para generación de creativos publicitarios (PIL), edición de video (ffmpeg) y renderizado de páginas a imagen (Playwright).</li>
+            <li><span class="check">✓</span> Diseño y desarrollo de landing pages y materiales HTML para campañas digitales.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="experiencia">
+      <div class="section-title">
+        <div>
+          <h2>Experiencia Laboral</h2>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="entry">
+          <div class="entry-head">
+            <div>
+              <div class="entry-title">Field Service Operative</div>
+              <div class="entry-org">Baker Hughes</div>
+            </div>
+            <div class="entry-date">2018 — actualidad</div>
+          </div>
+          <ul>
+            <li>Instalación, puesta en marcha y mantenimiento de Bombas Electrosumergibles (BES) —modelos TR3, TR4, FLEXPump— incluyendo tableros eléctricos de arranque y variadores de velocidad.</li>
+            <li>Diagnóstico de fallas en sistemas de control y equipos digitales de superficie para maximizar la disponibilidad operativa.</li>
+          </ul>
+        </div>
+
+        <div class="entry">
+          <div class="entry-head">
+            <div>
+              <div class="entry-title">Field Service Operative</div>
+              <div class="entry-org">San Antonio Internacional</div>
+            </div>
+            <div class="entry-date">Jul 2014 — Dic 2017</div>
+          </div>
+          <ul>
+            <li>Montaje y desmontaje de equipos de perforación; soporte técnico en operaciones críticas de campo.</li>
+          </ul>
+        </div>
+
+        <div class="entry">
+          <div class="entry-head">
+            <div>
+              <div class="entry-title">Coordinador de Base / Gestión Administrativa</div>
+              <div class="entry-org">Proficom Servicios Petroleros</div>
+            </div>
+            <div class="entry-date">2008 — 2014</div>
+          </div>
+          <ul>
+            <li>Diseñé y gestioné desde cero el área administrativa: planillas de personal, registro de movimientos, fichas de empleados y de móviles.</li>
+            <li>Elaboración de informes operativos para YPF, Sinopec y San Antonio Internacional.</li>
+            <li>Coordinación logística del transporte de personal petrolero entre domicilios y yacimientos.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="educacion">
+      <div class="section-title">
+        <div>
+          <h2>Educación</h2>
+        </div>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>Analista Programador / Desarrollador de Software</h3>
+          <p>UAI — Universidad Abierta Interamericana · 2018–2021</p>
+        </article>
+        <article class="card">
+          <h3>Diplomatura en Delitos Informáticos y Ciberseguridad</h3>
+          <p>UAI — Fac. de Derecho y Cs. Políticas · Ago–Dic 2020 · 54 hs · título marzo 2021</p>
+        </article>
+        <article class="card">
+          <h3>Administrador de Sistemas Linux</h3>
+          <p>Instituto Linux Argentina · seguridad de redes</p>
+        </article>
+        <article class="card">
+          <h3>Programación en lenguaje C</h3>
+          <p>Base fundacional — gestión de memoria y rendimiento</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="habilidades">
+      <div class="section-title">
+        <div>
+          <h2>Habilidades</h2>
+        </div>
+      </div>
+
+      <div class="card skills-grid">
+        <div class="skill-row"><b>Lenguajes</b><span>C · HTML/CSS · Python (con asistencia de IA)</span></div>
+        <div class="skill-row"><b>Sistemas</b><span>Administración Linux (seguridad) · Windows</span></div>
+        <div class="skill-row"><b>Datos</b><span>Excel/Sheets avanzado · diseño de padrones · automatización de reportes</span></div>
+        <div class="skill-row"><b>IA</b><span>Prompt engineering · Claude · ChatGPT · automatización con IA generativa</span></div>
+        <div class="skill-row"><b>Idiomas</b><span>Español (nativo) · Inglés técnico</span></div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="inner">
+        <div>Pablo Moya — CV generado por KeyVox</div>
+        <div><img src="keyvoxlogo.png" alt="KeyVox logo" class="logo-anim" style="height:60px;width:auto;"></div>
+        <div style="display:flex; gap:12px; flex-wrap:wrap;">
+          <a href="mailto:pablodavid2007@gmail.com">pablodavid2007@gmail.com</a>
+          <a href="https://github.com/PabloDavidMoya" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/pablo-david-moya-74b83027/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://desaf-ia.com/about.php" target="_blank" rel="noopener">DESAF-IA</a>
+          <a href="https://pablodavidmoya.github.io/key-vox/" target="_blank" rel="noopener">KeyVox</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+</body>
+</html>
