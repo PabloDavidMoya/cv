@@ -173,7 +173,13 @@
       transition: background .2s ease;
     }
     .lang-switch:hover{ background: rgba(255,255,255,.09); }
-    .lang-switch .flag-emoji{ font-size:16px; line-height:1; }
+    .lang-switch .flag-emoji{
+      width:21px;
+      height:14px;
+      border-radius:2px;
+      display:block;
+      box-shadow:0 0 0 1px rgba(255,255,255,.15);
+    }
     .lang-switch .chevron{ color: rgba(233,232,255,.5); font-size:11px; }
 
     @media (max-width:700px){
@@ -209,6 +215,27 @@
 </head>
 <body>
 
+  <!-- Banderas dibujadas a mano en SVG: no dependen de emojis del sistema,
+       se ven igual en Windows, Mac, Android e iOS. -->
+  <svg class="flag-sprite" aria-hidden="true" focusable="false" style="position:absolute;width:0;height:0;overflow:hidden;"><defs>
+    <symbol id="fl-es" viewBox="0 0 24 16">
+      <rect width="24" height="16" fill="#AA151B"/>
+      <rect y="4" width="24" height="8" fill="#F1BF00"/>
+    </symbol>
+    <symbol id="fl-us" viewBox="0 0 24 16">
+      <rect width="24" height="16" fill="#B22234"/>
+      <g fill="#fff">
+        <rect y="1.23" width="24" height="1.23"/>
+        <rect y="3.69" width="24" height="1.23"/>
+        <rect y="6.15" width="24" height="1.23"/>
+        <rect y="8.62" width="24" height="1.23"/>
+        <rect y="11.08" width="24" height="1.23"/>
+        <rect y="13.54" width="24" height="1.23"/>
+      </g>
+      <rect width="10" height="8.62" fill="#3C3B6E"/>
+    </symbol>
+  </defs></svg>
+
   <div class="wrap">
 
     <nav class="nav" aria-label="Navegación">
@@ -224,7 +251,7 @@
           <a class="btn btn-ghost" href="https://desaf-ia.com/about.php" target="_blank" rel="noopener">DESAF-IA</a>
           <a class="btn btn-ghost" href="https://pablodavidmoya.github.io/key-vox/" target="_blank" rel="noopener">KeyVox</a>
           <button type="button" class="lang-switch" id="langSwitch" onclick="toggleLang()" aria-label="Cambiar idioma / Switch language">
-            <span class="flag-emoji" id="langFlag">🇪🇸</span>
+            <svg class="flag-emoji" id="langFlag" aria-hidden="true"><use href="#fl-es"></use></svg>
             <span id="langCode">ES</span>
             <span class="chevron">⌄</span>
           </button>
@@ -458,7 +485,10 @@
 
       var flag = document.getElementById('langFlag');
       var code = document.getElementById('langCode');
-      if (flag) flag.textContent = lang === 'en' ? '🇺🇸' : '🇪🇸';
+      if (flag){
+        var use = flag.querySelector('use');
+        if (use) use.setAttribute('href', lang === 'en' ? '#fl-us' : '#fl-es');
+      }
       if (code) code.textContent = lang === 'en' ? 'EN' : 'ES';
     }
 
