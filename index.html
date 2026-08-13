@@ -202,8 +202,12 @@
       .wrap{ position:static; }
       .card{ background:#fff !important; border-color:#ddd !important; box-shadow:none !important; break-inside:avoid; }
       section{ padding:14px 0 !important; max-width:100% !important; }
+      /* Catch-all: cualquier texto heredado de los colores claros del tema oscuro
+         se fuerza a oscuro. Sin esto, clases fuera de esta lista (ej. .section-title p)
+         quedan con su color original de tema oscuro, casi invisible sobre fondo blanco. */
+      *{ color:#14171b !important; }
       h1, h2, h3, .entry-title{ color:#14171b !important; }
-      .lead, .cv-contact, .entry li, .entry-date, .skill-row span{ color:#333 !important; }
+      .lead, .cv-contact, .entry li, .entry-date, .skill-row span, .section-title p{ color:#333 !important; }
       .entry-org{ color:#7c3aed !important; }
       .grad{ -webkit-text-fill-color:#7c3aed; color:#7c3aed; background:none; }
       a{ color:#333 !important; }
