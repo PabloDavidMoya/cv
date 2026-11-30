@@ -1,0 +1,528 @@
+<!doctype html>
+<html lang="es" data-lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Pablo Moya — Field Service Operative Oil &amp; Gas: bombas electrosumergibles (BES), tableros y variadores, operaciones de pozo y logística de base.">
+  <!-- Vista previa al compartir por WhatsApp / redes -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Pablo Moya — CV Industrial / Oil &amp; Gas">
+  <meta property="og:description" content="Field Service Operative · 17+ años en Oil &amp; Gas · BES, variadores, perforación y logística. Mirá mi CV completo.">
+  <meta property="og:url" content="https://pablodavidmoya.github.io/cv/industrial.html">
+  <meta property="og:image" content="https://pablodavidmoya.github.io/cv/og-foto.jpg">
+  <meta property="og:image:width" content="600">
+  <meta property="og:image:height" content="600">
+  <meta property="og:locale" content="es_AR">
+  <meta name="twitter:card" content="summary">
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+  <meta name="googlebot" content="noindex, nofollow">
+
+  <link rel="icon" type="image/png" href="keyvoxlogo.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="keyvoxlogo.png">
+
+  <title>Pablo Moya — CV Industrial</title>
+  <link rel="stylesheet" href="styles.css">
+
+  <style>
+    /* Ajustes propios de la página CV, no tocan styles.css compartido */
+    .cv-contact{
+      display:flex;
+      flex-wrap:wrap;
+      gap:8px 14px;
+      margin-top:16px;
+      font-size:13.5px;
+      color: rgba(233,232,255,.78);
+    }
+    .cv-contact a{ color: rgba(233,232,255,.78); border-bottom:1px dotted rgba(233,232,255,.35); }
+    .cv-contact a:hover{ color:#fff; border-color:#fff; }
+
+    .entry{
+      padding:16px 0;
+      border-bottom:1px solid rgba(255,255,255,.08);
+    }
+    .entry:last-child{ border-bottom:none; padding-bottom:0; }
+    .entry-head{
+      display:flex;
+      justify-content:space-between;
+      align-items:baseline;
+      flex-wrap:wrap;
+      gap:6px 14px;
+    }
+    .entry-title{ font-weight:800; font-size:15.5px; color:#fff; }
+    .entry-org{ font-size:13.5px; color: rgba(168,85,247,.95); font-weight:700; }
+    .entry-date{
+      font-size:12px;
+      color: rgba(233,232,255,.55);
+      white-space:nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+    .entry ul{
+      margin:10px 0 0;
+      padding-left:18px;
+      display:flex;
+      flex-direction:column;
+      gap:6px;
+    }
+    .entry li{
+      font-size:13.6px;
+      color: rgba(233,232,255,.72);
+      line-height:1.55;
+    }
+    .entry li::marker{ color: var(--lila); }
+
+    .skills-grid{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:14px 24px;
+    }
+    .skill-row{ font-size:13.5px; display:flex; gap:8px; }
+    .skill-row b{
+      font-size:11px;
+      letter-spacing:.04em;
+      text-transform:uppercase;
+      color: rgba(233,232,255,.5);
+      min-width:92px;
+      font-weight:700;
+    }
+    .skill-row span{ color: rgba(233,232,255,.82); }
+
+    @media (max-width:700px){
+      .skills-grid{ grid-template-columns:1fr; }
+    }
+
+    .hero-photo{
+      width:132px;
+      height:132px;
+      border-radius:50%;
+      object-fit:cover;
+      border:3px solid rgba(168,85,247,.55);
+      box-shadow:0 8px 30px rgba(0,0,0,.35);
+      flex-shrink:0;
+    }
+    .hero-top{
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:24px;
+      flex-wrap:wrap;
+    }
+
+    /* hero centrado en la página de CV */
+    .hero-copy{ text-align:center; display:flex; flex-direction:column; align-items:center; }
+    .hero-copy .cv-contact,
+    .hero-copy .hero-meta{ justify-content:center; }
+    .hero-copy .lead{ max-width:760px; }
+
+    .whatsapp-float{
+      position:fixed;
+      right:22px;
+      bottom:22px;
+      z-index:999;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      width:64px;
+      height:64px;
+      border-radius:50%;
+      box-shadow:0 8px 24px rgba(0,0,0,.35), 0 0 0 rgba(37,211,102,.6);
+      animation: wa-pulse 2.6s ease-in-out infinite;
+      transition: transform .2s ease;
+    }
+    .whatsapp-float:hover{ transform:scale(1.08); }
+    .whatsapp-float img{
+      width:100%;
+      height:100%;
+      border-radius:50%;
+      object-fit:cover;
+      border:2px solid rgba(255,255,255,.85);
+    }
+    .whatsapp-float .wa-badge{
+      position:absolute;
+      right:-3px;
+      bottom:-3px;
+      width:24px;
+      height:24px;
+      border-radius:50%;
+      background:#25D366;
+      border:2px solid #0b0b1f;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+    }
+    .whatsapp-float .wa-badge svg{ width:14px; height:14px; }
+
+    @keyframes wa-pulse{
+      0%,100%{ box-shadow:0 8px 24px rgba(0,0,0,.35), 0 0 0 0 rgba(37,211,102,.55); }
+      50%{ box-shadow:0 8px 24px rgba(0,0,0,.35), 0 0 0 12px rgba(37,211,102,0); }
+    }
+    @media (prefers-reduced-motion: reduce){
+      .whatsapp-float{ animation:none; }
+    }
+
+    .nav-actions{
+      display:flex;
+      gap:10px;
+      flex-wrap:wrap;
+      justify-content:flex-end;
+      align-items:center;
+    }
+
+    .lang-switch{
+      display:flex;
+      align-items:center;
+      gap:7px;
+      padding:6px 12px 6px 8px;
+      border-radius:999px;
+      border:1px solid rgba(255,255,255,.14);
+      background: rgba(255,255,255,.04);
+      cursor:pointer;
+      font-size:13px;
+      font-weight:700;
+      color:#fff;
+      transition: background .2s ease;
+    }
+    .lang-switch:hover{ background: rgba(255,255,255,.09); }
+    .lang-switch .flag-emoji{
+      width:21px;
+      height:14px;
+      border-radius:2px;
+      display:block;
+      box-shadow:0 0 0 1px rgba(255,255,255,.15);
+    }
+    .lang-switch .chevron{ color: rgba(233,232,255,.5); font-size:11px; }
+
+    @media (max-width:700px){
+      .nav-inner{ flex-wrap:wrap; justify-content:center; row-gap:10px; }
+      .nav-actions{ justify-content:center; gap:8px; }
+      .nav-actions .btn{ padding:9px 11px; font-size:12.5px; }
+      .whatsapp-float{ right:14px; bottom:14px; width:56px; height:56px; }
+      .whatsapp-float .wa-badge{ width:20px; height:20px; }
+      .whatsapp-float .wa-badge svg{ width:12px; height:12px; }
+    }
+
+    /* toggle de idioma */
+    [data-lang="es"] .i18n-en{ display:none; }
+    [data-lang="en"] .i18n-es{ display:none; }
+
+    @media print{
+      .nav, .no-print{ display:none !important; }
+      body{ background:#fff !important; color:#14171b !important; }
+      body::before{ display:none !important; }
+      .wrap{ position:static; }
+      .card{ background:#fff !important; border-color:#ddd !important; box-shadow:none !important; break-inside:avoid; }
+      section{ padding:14px 0 !important; max-width:100% !important; }
+      /* Catch-all: cualquier texto heredado de los colores claros del tema oscuro
+         se fuerza a oscuro. Sin esto, clases fuera de esta lista (ej. .section-title p)
+         quedan con su color original de tema oscuro, casi invisible sobre fondo blanco. */
+      *{ color:#14171b !important; }
+      h1, h2, h3, .entry-title{ color:#14171b !important; }
+      .lead, .cv-contact, .entry li, .entry-date, .skill-row span, .section-title p{ color:#333 !important; }
+      .entry-org{ color:#7c3aed !important; }
+      .grad{ -webkit-text-fill-color:#7c3aed; color:#7c3aed; background:none; }
+      a{ color:#333 !important; }
+      header.hero{ padding-top:0 !important; }
+      .hero-photo{ border-color:#7c3aed !important; box-shadow:none !important; }
+      @page{ size:A4; margin:14mm 12mm; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Banderas dibujadas a mano en SVG: no dependen de emojis del sistema,
+       se ven igual en Windows, Mac, Android e iOS. -->
+  <svg class="flag-sprite" aria-hidden="true" focusable="false" style="position:absolute;width:0;height:0;overflow:hidden;"><defs>
+    <symbol id="fl-es" viewBox="0 0 24 16">
+      <rect width="24" height="16" fill="#AA151B"/>
+      <rect y="4" width="24" height="8" fill="#F1BF00"/>
+    </symbol>
+    <symbol id="fl-us" viewBox="0 0 24 16">
+      <rect width="24" height="16" fill="#B22234"/>
+      <g fill="#fff">
+        <rect y="1.23" width="24" height="1.23"/>
+        <rect y="3.69" width="24" height="1.23"/>
+        <rect y="6.15" width="24" height="1.23"/>
+        <rect y="8.62" width="24" height="1.23"/>
+        <rect y="11.08" width="24" height="1.23"/>
+        <rect y="13.54" width="24" height="1.23"/>
+      </g>
+      <rect width="10" height="8.62" fill="#3C3B6E"/>
+    </symbol>
+  </defs></svg>
+
+  <div class="wrap">
+
+    <nav class="nav" aria-label="Navegación">
+      <div class="nav-inner">
+        <div class="brand">
+          <a href="https://pablodavidmoya.github.io/key-vox/" style="display:flex;align-items:center;gap:10px;">
+            <img src="keyvoxlogo.png" alt="KeyVox logo" class="logo-anim" style="height:40px;width:auto;">
+          </a>
+        </div>
+        <div class="nav-actions">
+          <a class="btn btn-ghost" href="index.html"><span class="i18n-es">CV Tecnología</span><span class="i18n-en">Tech Resume</span></a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/pablo-david-moya-74b83027/" target="_blank" rel="noopener">LinkedIn</a>
+          <button type="button" class="lang-switch" id="langSwitch" onclick="toggleLang()" aria-label="Cambiar idioma / Switch language">
+            <svg class="flag-emoji" id="langFlag" aria-hidden="true"><use href="#fl-es"></use></svg>
+            <span id="langCode">ES</span>
+            <span class="chevron">⌄</span>
+          </button>
+          <button class="btn btn-primary" onclick="window.print()"><span class="i18n-es">Descargar PDF</span><span class="i18n-en">Download PDF</span></button>
+        </div>
+      </div>
+    </nav>
+
+    <header class="hero" id="top" style="grid-template-columns:1fr; padding-bottom:10px;">
+      <div class="hero-copy">
+        <div class="hero-top">
+          <img class="hero-photo" src="foto.png" alt="Foto de Pablo Moya">
+          <div>
+            <div class="badge">
+              <span class="dot"></span>
+              <span class="i18n-es">Field Service · Oil &amp; Gas</span>
+              <span class="i18n-en">Field Service · Oil &amp; Gas</span>
+            </div>
+
+            <h1 style="font-size:clamp(34px,5vw,52px); margin:0;">Pablo <span class="grad">Moya</span></h1>
+          </div>
+        </div>
+
+        <p class="lead hero-lead-strong">
+          <span class="i18n-es">
+            Técnico de campo con <strong>más de 17 años en la industria petrolera</strong> y más de 8 como Field Service
+            Operative en Baker Hughes, especializado en <strong>instalación, puesta en marcha y mantenimiento de Bombas
+            Electrosumergibles (BES)</strong>, tableros eléctricos de arranque y variadores de velocidad. Experiencia previa
+            en montaje y desmontaje de equipos de perforación y en coordinación de base y logística de personal para
+            operadoras como YPF y Sinopec. Disponibilidad para trabajo por rotación y traslado.
+          </span>
+          <span class="i18n-en">
+            Field technician with <strong>17+ years in the oil &amp; gas industry</strong> and 8+ years as a Field Service
+            Operative with Baker Hughes, specialized in <strong>installation, commissioning and maintenance of Electric
+            Submersible Pumps (ESP)</strong>, electrical starter panels and variable speed drives. Previous experience in
+            drilling rig-up/rig-down and in base coordination and personnel logistics for operators such as YPF and
+            Sinopec. Available for rotational schedules and relocation.
+          </span>
+        </p>
+
+        <div class="cv-contact">
+          <span>Puerto Deseado, Santa Cruz, Argentina</span>
+          <span>+595 971 853 291</span>
+          <a href="mailto:pablodavid2007@gmail.com">pablodavid2007@gmail.com</a>
+          <a href="https://github.com/PabloDavidMoya" target="_blank" rel="noopener">github.com/PabloDavidMoya</a>
+        </div>
+
+        <div class="hero-meta">
+          <span class="pill"><span class="i18n-es">Bombas Electrosumergibles (BES)</span><span class="i18n-en">Electric Submersible Pumps (ESP)</span></span>
+          <span class="pill"><span class="i18n-es">Variadores &amp; Tableros</span><span class="i18n-en">VSD &amp; Starter Panels</span></span>
+          <span class="pill"><span class="i18n-es">Operaciones de Pozo</span><span class="i18n-en">Well Operations</span></span>
+          <span class="pill"><span class="i18n-es">Logística de Base</span><span class="i18n-en">Base Logistics</span></span>
+          <span class="pill"><span class="i18n-es">Trabajo por Rotación</span><span class="i18n-en">Rotational Work</span></span>
+        </div>
+      </div>
+    </header>
+
+    <section id="competencias">
+      <div class="section-title">
+        <div>
+          <h2><span class="i18n-es">Competencias Operativas</span><span class="i18n-en">Core Operational Competencies</span></h2>
+          <p><span class="i18n-es">Lo que hago en campo, con equipos y operadoras reales.</span><span class="i18n-en">What I do in the field, on real equipment and for real operators.</span></p>
+        </div>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></div>
+          <h3><span class="i18n-es">Bombeo Electrosumergible (BES / ESP)</span><span class="i18n-en">Electric Submersible Pumping (ESP)</span></h3>
+          <p style="color:rgba(168,85,247,.95); font-weight:700; font-size:13px; margin-bottom:8px;">Baker Hughes · 2018 — <span class="i18n-es">actualidad</span><span class="i18n-en">present</span></p>
+          <ul class="list">
+            <li><span class="check">✓</span> <span class="i18n-es">Instalación, puesta en marcha y mantenimiento de equipos TR3, TR4 y FLEXPump.</span><span class="i18n-en">Installation, commissioning and maintenance of TR3, TR4 and FLEXPump systems.</span></li>
+            <li><span class="check">✓</span> <span class="i18n-es">Tableros eléctricos de arranque y variadores de velocidad (VSD).</span><span class="i18n-en">Electrical starter panels and variable speed drives (VSD).</span></li>
+            <li><span class="check">✓</span> <span class="i18n-es">Diagnóstico de fallas en sistemas de control y equipos digitales de superficie.</span><span class="i18n-en">Fault diagnosis on control systems and surface digital equipment.</span></li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M8 6h8M7 22h10M9 10h6M8 14h8"/></svg></div>
+          <h3><span class="i18n-es">Perforación y Operaciones de Campo</span><span class="i18n-en">Drilling &amp; Field Operations</span></h3>
+          <p style="color:rgba(168,85,247,.95); font-weight:700; font-size:13px; margin-bottom:8px;">San Antonio Internacional · 2014 — 2017</p>
+          <ul class="list">
+            <li><span class="check">✓</span> <span class="i18n-es">Montaje y desmontaje de equipos de perforación (rig-up / rig-down).</span><span class="i18n-en">Rig-up and rig-down of drilling equipment.</span></li>
+            <li><span class="check">✓</span> <span class="i18n-es">Soporte técnico en operaciones críticas de campo.</span><span class="i18n-en">Technical support for critical field operations.</span></li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v10H3zM14 10h4l3 3v4h-7"/><circle cx="7" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/></svg></div>
+          <h3><span class="i18n-es">Coordinación de Base y Logística</span><span class="i18n-en">Base Coordination &amp; Logistics</span></h3>
+          <p style="color:rgba(168,85,247,.95); font-weight:700; font-size:13px; margin-bottom:8px;">Proficom Servicios Petroleros · 2008 — 2014</p>
+          <ul class="list">
+            <li><span class="check">✓</span> <span class="i18n-es">Logística de transporte de personal petrolero entre domicilios y yacimientos.</span><span class="i18n-en">Oilfield personnel transport logistics between homes and worksites.</span></li>
+            <li><span class="check">✓</span> <span class="i18n-es">Control de personal y de móviles: planillas, fichas y registro de movimientos.</span><span class="i18n-en">Personnel and vehicle control: spreadsheets, records and movement logs.</span></li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M12 20V4M20 20v-7"/><path d="M2 20h20"/></svg></div>
+          <h3><span class="i18n-es">Reportes Operativos y Control</span><span class="i18n-en">Operational Reporting &amp; Control</span></h3>
+          <p style="color:rgba(168,85,247,.95); font-weight:700; font-size:13px; margin-bottom:8px;"><span class="i18n-es">Operadoras: YPF · Sinopec · San Antonio Internacional</span><span class="i18n-en">Operators: YPF · Sinopec · San Antonio Internacional</span></p>
+          <ul class="list">
+            <li><span class="check">✓</span> <span class="i18n-es">Elaboración de informes operativos para operadoras y contratistas.</span><span class="i18n-en">Preparation of operational reports for operators and contractors.</span></li>
+            <li><span class="check">✓</span> <span class="i18n-es">Automatización de reportes y auditoría de datos con planillas y Python.</span><span class="i18n-en">Report and data-audit automation with spreadsheets and Python.</span></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="experiencia">
+      <div class="section-title">
+        <div>
+          <h2><span class="i18n-es">Experiencia Laboral</span><span class="i18n-en">Work Experience</span></h2>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="entry">
+          <div class="entry-head">
+            <div>
+              <div class="entry-title">Field Service Operative</div>
+              <div class="entry-org">Baker Hughes</div>
+            </div>
+            <div class="entry-date"><span class="i18n-es">2018 — actualidad</span><span class="i18n-en">2018 — present</span></div>
+          </div>
+          <ul>
+            <li><span class="i18n-es">Instalación, puesta en marcha y mantenimiento de Bombas Electrosumergibles (BES) —modelos TR3, TR4, FLEXPump— incluyendo tableros eléctricos de arranque y variadores de velocidad.</span><span class="i18n-en">Installation, commissioning, and maintenance of Electric Submersible Pumps (ESP) —TR3, TR4, FLEXPump models— including electrical starter panels and variable speed drives.</span></li>
+            <li><span class="i18n-es">Diagnóstico de fallas en sistemas de control y equipos digitales de superficie para maximizar la disponibilidad operativa de los pozos.</span><span class="i18n-en">Fault diagnosis on control systems and surface digital equipment to maximize well uptime.</span></li>
+          </ul>
+        </div>
+
+        <div class="entry">
+          <div class="entry-head">
+            <div>
+              <div class="entry-title">Field Service Operative</div>
+              <div class="entry-org">San Antonio Internacional</div>
+            </div>
+            <div class="entry-date"><span class="i18n-es">Jul 2014 — Dic 2017</span><span class="i18n-en">Jul 2014 — Dec 2017</span></div>
+          </div>
+          <ul>
+            <li><span class="i18n-es">Montaje y desmontaje de equipos de perforación; soporte técnico en operaciones críticas de campo.</span><span class="i18n-en">Rig-up and rig-down of drilling equipment; technical support for critical field operations.</span></li>
+          </ul>
+        </div>
+
+        <div class="entry">
+          <div class="entry-head">
+            <div>
+              <div class="entry-title"><span class="i18n-es">Coordinador de Base / Gestión Administrativa</span><span class="i18n-en">Base Coordinator / Administrative Management</span></div>
+              <div class="entry-org">Proficom Servicios Petroleros</div>
+            </div>
+            <div class="entry-date">2008 — 2014</div>
+          </div>
+          <ul>
+            <li><span class="i18n-es">Diseñé y gestioné desde cero el área administrativa: planillas de personal, registro de movimientos, fichas de empleados y de móviles.</span><span class="i18n-en">Designed and managed the administrative department from scratch: personnel spreadsheets, movement logs, employee and vehicle records.</span></li>
+            <li><span class="i18n-es">Elaboración de informes operativos para YPF, Sinopec y San Antonio Internacional.</span><span class="i18n-en">Prepared operational reports for YPF, Sinopec, and San Antonio Internacional.</span></li>
+            <li><span class="i18n-es">Coordinación logística del transporte de personal petrolero entre domicilios y yacimientos.</span><span class="i18n-en">Logistics coordination for oilfield personnel transportation between homes and worksites.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="educacion">
+      <div class="section-title">
+        <div>
+          <h2><span class="i18n-es">Educación y Formación</span><span class="i18n-en">Education &amp; Training</span></h2>
+        </div>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="card">
+          <h3><span class="i18n-es">Analista Programador / Desarrollador de Software</span><span class="i18n-en">Programmer Analyst / Software Developer</span></h3>
+          <p>UAI — Universidad Abierta Interamericana · 2018–2021</p>
+        </article>
+        <article class="card">
+          <h3><span class="i18n-es">Diplomatura en Delitos Informáticos y Ciberseguridad</span><span class="i18n-en">Diploma in Cybercrime and Cybersecurity</span></h3>
+          <p><span class="i18n-es">UAI · 54 hs · título marzo 2021</span><span class="i18n-en">UAI · 54 hrs · degree awarded March 2021</span></p>
+        </article>
+      </div>
+    </section>
+
+    <section id="habilidades">
+      <div class="section-title">
+        <div>
+          <h2><span class="i18n-es">Habilidades</span><span class="i18n-en">Skills</span></h2>
+        </div>
+      </div>
+
+      <div class="card skills-grid">
+        <div class="skill-row"><b><span class="i18n-es">Equipos</span><span class="i18n-en">Equipment</span></b><span><span class="i18n-es">BES TR3 · TR4 · FLEXPump · equipos de perforación</span><span class="i18n-en">ESP TR3 · TR4 · FLEXPump · drilling equipment</span></span></div>
+        <div class="skill-row"><b><span class="i18n-es">Eléctrico</span><span class="i18n-en">Electrical</span></b><span><span class="i18n-es">Tableros de arranque · variadores de velocidad (VSD) · sistemas de control</span><span class="i18n-en">Starter panels · variable speed drives (VSD) · control systems</span></span></div>
+        <div class="skill-row"><b><span class="i18n-es">Campo</span><span class="i18n-en">Field</span></b><span><span class="i18n-es">Puesta en marcha · mantenimiento · diagnóstico de fallas · rig-up / rig-down</span><span class="i18n-en">Commissioning · maintenance · troubleshooting · rig-up / rig-down</span></span></div>
+        <div class="skill-row"><b><span class="i18n-es">Logística</span><span class="i18n-en">Logistics</span></b><span><span class="i18n-es">Coordinación de base · transporte de personal · control de móviles</span><span class="i18n-en">Base coordination · personnel transport · vehicle control</span></span></div>
+        <div class="skill-row"><b><span class="i18n-es">Gestión</span><span class="i18n-en">Admin</span></b><span><span class="i18n-es">Informes operativos · Excel/Sheets avanzado · automatización con Python</span><span class="i18n-en">Operational reports · advanced Excel/Sheets · Python automation</span></span></div>
+        <div class="skill-row"><b><span class="i18n-es">Disponibilidad</span><span class="i18n-en">Availability</span></b><span><span class="i18n-es">Rotación y traslado</span><span class="i18n-en">Rotational schedules and relocation</span></span></div>
+        <div class="skill-row"><b><span class="i18n-es">Idiomas</span><span class="i18n-en">Languages</span></b><span><span class="i18n-es">Español (nativo) · Inglés técnico</span><span class="i18n-en">Spanish (native) · Technical English</span></span></div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="inner">
+        <div><span class="i18n-es">Pablo Moya — CV Industrial</span><span class="i18n-en">Pablo Moya — Industrial Resume</span></div>
+        <div><img src="keyvoxlogo.png" alt="KeyVox logo" class="logo-anim" style="height:60px;width:auto;"></div>
+        <div style="display:flex; gap:12px; flex-wrap:wrap;">
+          <a href="mailto:pablodavid2007@gmail.com">pablodavid2007@gmail.com</a>
+          <a href="https://github.com/PabloDavidMoya" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/pablo-david-moya-74b83027/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <a class="whatsapp-float no-print" href="https://wa.me/595971853291" target="_blank" rel="noopener" aria-label="Escribime por WhatsApp">
+    <img src="foto.png" alt="Foto de Pablo Moya">
+    <span class="wa-badge">
+      <svg viewBox="0 0 24 24" fill="#fff"><path d="M17.47 14.38c-.29-.15-1.7-.84-1.96-.93-.26-.1-.46-.15-.65.14-.19.29-.75.93-.92 1.12-.17.19-.34.22-.63.07-.29-.15-1.22-.45-2.33-1.44-.86-.77-1.44-1.71-1.61-2-.17-.29-.02-.45.13-.6.13-.13.29-.34.44-.51.15-.17.19-.29.29-.48.1-.19.05-.36-.02-.51-.07-.15-.65-1.57-.89-2.15-.23-.56-.47-.48-.65-.49-.17-.01-.36-.01-.55-.01-.19 0-.51.07-.78.36-.26.29-1.02 1-1.02 2.43 0 1.43 1.05 2.82 1.19 3.01.15.19 2.06 3.15 5 4.42.7.3 1.24.48 1.67.61.7.22 1.34.19 1.84.12.56-.08 1.7-.7 1.94-1.37.24-.68.24-1.26.17-1.37-.07-.12-.26-.19-.55-.34z"/><path d="M12.01 2C6.49 2 2.02 6.48 2.02 12c0 1.88.51 3.65 1.4 5.16L2 22l4.98-1.3A9.96 9.96 0 0 0 12.01 22C17.53 22 22 17.52 22 12S17.53 2 12.01 2zm0 18.06c-1.71 0-3.31-.47-4.68-1.28l-.34-.2-3.1.81.83-3.03-.22-.31A8.02 8.02 0 0 1 3.98 12c0-4.42 3.6-8.02 8.02-8.02 4.42 0 8.02 3.6 8.02 8.02 0 4.42-3.6 8.02-8.02 8.02z"/></svg>
+    </span>
+  </a>
+
+  <script>
+    function applyLang(lang){
+      document.documentElement.setAttribute('lang', lang);
+      document.documentElement.setAttribute('data-lang', lang);
+      document.title = lang === 'en' ? 'Pablo Moya — Industrial Resume' : 'Pablo Moya — CV Industrial';
+
+      var nav = document.querySelector('nav.nav');
+      if (nav) nav.setAttribute('aria-label', lang === 'en' ? 'Navigation' : 'Navegación');
+
+      var wa = document.querySelector('.whatsapp-float');
+      if (wa){
+        wa.setAttribute('aria-label', lang === 'en' ? 'Message me on WhatsApp' : 'Escribime por WhatsApp');
+        var img = wa.querySelector('img');
+        if (img) img.alt = lang === 'en' ? 'Photo of Pablo Moya' : 'Foto de Pablo Moya';
+      }
+
+      var flag = document.getElementById('langFlag');
+      var code = document.getElementById('langCode');
+      if (flag){
+        var use = flag.querySelector('use');
+        if (use) use.setAttribute('href', lang === 'en' ? '#fl-us' : '#fl-es');
+      }
+      if (code) code.textContent = lang === 'en' ? 'EN' : 'ES';
+    }
+
+    function setLang(lang){
+      applyLang(lang);
+      localStorage.setItem('cvLang', lang);
+    }
+
+    function toggleLang(){
+      var cur = document.documentElement.getAttribute('data-lang') || 'es';
+      setLang(cur === 'es' ? 'en' : 'es');
+    }
+
+    (function(){
+      var saved = localStorage.getItem('cvLang');
+      if (saved === 'en') applyLang('en');
+    })();
+  </script>
+
+</body>
+</html>
